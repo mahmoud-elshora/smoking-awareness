@@ -63,16 +63,27 @@ const fmt1 = new Intl.NumberFormat('en-US', { minimumFractionDigits: 1, maximumF
 const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const counters = document.querySelectorAll('[data-count]');
+// The real figure ships in the HTML, so the page is correct without JS.
+// The count-up is only an enhancement: it starts from zero and always
+// finishes on the real value, even if a frame throws or motion is reduced.
 function runCounter(el) {
   const target = parseFloat(el.dataset.count);
+  if (!isFinite(target)) return;
   const nf = el.dataset.dec ? fmt1 : fmt;
-  if (reduce) { el.textContent = nf.format(target); return; }
+  const finalText = nf.format(target);
+  if (reduce) { el.textContent = finalText; return; }
   const start = performance.now();
   const dur = 1200;
   const step = t => {
     const p = Math.min((t - start) / dur, 1);
-    el.textContent = nf.format(target * (1 - Math.pow(1 - p, 3)));
-    if (p < 1) requestAnimationFrame(step);
+    try {
+      if (p < 1) {
+        el.textContent = nf.format(target * (1 - Math.pow(1 - p, 3)));
+        requestAnimationFrame(step);
+        return;
+      }
+    } catch (err) { /* fall through to the real value */ }
+    el.textContent = finalText;
   };
   requestAnimationFrame(step);
 }
@@ -89,7 +100,10 @@ if ('IntersectionObserver' in window) {
   counters.forEach(c => io.observe(c));
   document.querySelectorAll('.timeline li').forEach(li => io.observe(li));
 } else {
-  counters.forEach(c => { c.textContent = (c.dataset.dec ? fmt1 : fmt).format(parseFloat(c.dataset.count)); });
+  counters.forEach(c => {
+    const v = parseFloat(c.dataset.count);
+    if (isFinite(v)) c.textContent = (c.dataset.dec ? fmt1 : fmt).format(v);
+  });
   document.querySelectorAll('.timeline li').forEach(li => li.classList.add('in'));
 }
 
