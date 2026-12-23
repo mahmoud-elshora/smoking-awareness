@@ -5,18 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>نَفَس | حملة توعية بأضرار التدخين</title>
 <meta name="description" content="موقع توعوي عن أضرار التدخين على الجسم والأسرة والمال، وما يحدث لجسمك بعد الإقلاع، ووسائل الحصول على المساعدة في مصر.">
+<meta name="theme-color" content="#14110f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="نَفَس | حملة توعية بأضرار التدخين">
+<meta property="og:description" content="ما يفعله التدخين بجسمك، وما يحدث له بعد آخر سيجارة، وكيف تطلب المساعدة في مصر.">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314110f'/%3E%3Cpath d='M7 20c3 0 3-8 6-8s3 8 6 8 3-8 6-8' fill='none' stroke='%23d94f16' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a href="#top" class="brand">نَفَس</a>
-    <nav aria-label="أقسام الموقع">
-      <a href="#facts">حقائق</a>
+<header class="topbar" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 30 18" aria-hidden="true"><path d="M1 12c3 0 3-6 6-6s3 6 6 6 3-6 6-6 3 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>نَفَس</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="فتح القائمة">
+      <span></span><span></span>
+    </button>
+    <nav id="nav" aria-label="أقسام الموقع">
+      <a href="#facts">الأرقام</a>
       <a href="#body">الجسم</a>
       <a href="#others">من حولك</a>
       <a href="#quit">بعد الإقلاع</a>
@@ -26,133 +36,122 @@
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
-  <!-- Hero -->
   <section class="hero">
-    <div class="smoke" aria-hidden="true">
-      <span></span><span></span><span></span><span></span><span></span>
-    </div>
-    <div class="wrap hero-inner">
-      <p class="eyebrow">حملة توعية بأضرار التدخين</p>
-      <h1>كل سيجارة<br><span class="ember">تأخذ منك شيئًا.</span></h1>
-      <p class="lead">من رئتيك وقلبك، ومن صحة من تحبهم، ومن مالك. لا يوجد مستوى آمن للتعرض للتبغ، لكن جسمك يبدأ في التعافي بعد عشرين دقيقة فقط من آخر سيجارة.</p>
-      <div class="hero-actions">
-        <a href="#quit" class="btn btn-primary">ماذا يحدث عندما تُقلع؟</a>
-        <a href="#body" class="btn btn-ghost">اعرف الأضرار</a>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">حملة توعية بأضرار التدخين</p>
+        <h1>كل سيجارة<br><em>تأخذ منك شيئًا.</em></h1>
+        <p class="lead">من رئتيك وقلبك، ومن صحة من تحبهم، ومن مالك. لا يوجد مستوى آمن للتعرض للتبغ، لكن جسمك يبدأ في التعافي بعد عشرين دقيقة فقط من آخر سيجارة.</p>
+        <div class="hero-actions">
+          <a href="#quit" class="btn btn-solid">ماذا يحدث عندما تُقلع؟</a>
+          <a href="#help" class="btn btn-line">أحتاج مساعدة الآن</a>
+        </div>
+      </div>
+      <div class="breath" aria-hidden="true">
+        <svg viewBox="0 0 300 300" class="breath-svg">
+          <circle cx="150" cy="150" r="118" class="ring-outer"/>
+          <circle cx="150" cy="150" r="86" class="ring-inner"/>
+          <path class="wave" d="M20 150 q20 -54 40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+          <circle cx="150" cy="150" r="10" class="core"/>
+        </svg>
+        <p class="breath-note">شهيق 4 ثوان · زفير 6 ثوان</p>
       </div>
     </div>
-    <div class="cig" aria-hidden="true">
-      <div class="cig-body"><div class="cig-burn"></div></div>
-      <div class="cig-filter"></div>
-    </div>
+    <div class="hero-rule" aria-hidden="true"></div>
   </section>
 
-  <!-- Facts -->
-  <section id="facts" class="section facts">
+  <section id="facts" class="section">
     <div class="wrap">
-      <h2 class="section-title">الأرقام لا تكذب</h2>
+      <p class="kicker">01 — الأرقام</p>
+      <h2 class="h2">الأرقام لا تكذب</h2>
       <div class="stats">
         <article class="stat">
-          <p class="stat-num"><span data-count="7">0</span><small> ملايين+</small></p>
+          <p class="stat-num"><span data-count="7">0</span><span class="unit">ملايين+</span></p>
           <p class="stat-label">شخص يموتون سنويًا بسبب التبغ حول العالم</p>
         </article>
         <article class="stat">
-          <p class="stat-num"><span data-count="1.6" data-dec="1">0</span><small> مليون+</small></p>
+          <p class="stat-num"><span data-count="1.6" data-dec="1">0</span><span class="unit">مليون+</span></p>
           <p class="stat-label">منهم غير مدخنين ماتوا بسبب التدخين السلبي</p>
         </article>
         <article class="stat">
-          <p class="stat-num"><span data-count="20">0</span><small>+</small></p>
-          <p class="stat-label">نوعًا من السرطان يرتبط بتعاطي التبغ</p>
+          <p class="stat-num"><span data-count="20">0</span><span class="unit">+</span></p>
+          <p class="stat-label">نوعًا رئيسيًا وفرعيًا من السرطان يرتبط بتعاطي التبغ</p>
         </article>
         <article class="stat">
-          <p class="stat-num"><span data-count="60">0</span><small>٪</small></p>
+          <p class="stat-num"><span data-count="60">0</span><span class="unit">%</span></p>
           <p class="stat-label">من المدخنين في المتوسط يريدون الإقلاع</p>
         </article>
       </div>
-      <p class="source-note">المصدر: <a href="https://www.who.int/ar/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">صحيفة وقائع منظمة الصحة العالمية عن التبغ والنيكوتين</a></p>
+      <p class="source">المصدر: <a href="https://www.who.int/ar/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">صحيفة وقائع منظمة الصحة العالمية عن التبغ والنيكوتين</a></p>
     </div>
   </section>
 
-  <!-- Body -->
-  <section id="body" class="section body-sec">
+  <section id="body" class="section alt">
     <div class="wrap">
-      <h2 class="section-title">ماذا يفعل التدخين بجسمك؟</h2>
-      <p class="section-intro">يلحق التبغ الضرر بجميع أعضاء الجسم تقريبًا. اضغط على أي عضو لتعرف المزيد.</p>
+      <p class="kicker">02 — الجسم</p>
+      <h2 class="h2">ماذا يفعل التدخين بجسمك؟</h2>
+      <p class="intro">يلحق التبغ الضرر بجميع أعضاء الجسم تقريبًا. اختر عضوًا لتعرف ما يفعله به.</p>
 
-      <div class="body-grid">
-        <div class="figure" aria-hidden="true">
-          <svg viewBox="0 0 200 420" class="silhouette">
-            <circle cx="100" cy="52" r="36" class="sil"/>
-            <rect x="86" y="84" width="28" height="22" class="sil"/>
-            <path d="M48 112 Q100 96 152 112 L162 250 Q100 266 38 250 Z" class="sil"/>
-            <path d="M48 116 L20 236 L36 240 L62 140 Z" class="sil"/>
-            <path d="M152 116 L180 236 L164 240 L138 140 Z" class="sil"/>
-            <path d="M58 250 L70 408 L94 408 L98 262 Z" class="sil"/>
-            <path d="M142 250 L130 408 L106 408 L102 262 Z" class="sil"/>
+      <div class="organ-wrap">
+        <div class="torso">
+          <svg viewBox="0 0 220 272" role="img" aria-label="رسم تخطيطي للصدر والرئتين">
+            <circle cx="110" cy="42" r="26" class="sil"/>
+            <path d="M100 66 v12 h20 v-12" class="sil"/>
+            <path d="M110 78 c-24 0-42 10-50 28 -6 16-8 42-8 70 0 22 0 40 2 58 2 14 20 18 38 14 6-1 12-2 18-2 s12 1 18 2 c18 4 36 0 38-14 2-18 2-36 2-58 0-28-2-54-8-70 -8-18-26-28-50-28z" class="sil"/>
+            <path d="M110 78 v30 M110 108 l-18 16 M110 108 l18 16" class="sil"/>
+            <path d="M92 124 c-10 6-16 20-18 36 -2 16-1 30 2 40 2 6 8 8 13 5 5-3 6-8 6-16z" class="lung"/>
+            <path d="M128 124 c10 6 16 20 18 36 2 16 1 30-2 40 -2 6-8 8-13 5 -5-3-6-8-6-16z" class="lung"/>
             <g class="pins">
-              <circle cx="100" cy="44" r="9" data-organ="brain"/>
-              <circle cx="100" cy="74" r="9" data-organ="mouth"/>
-              <circle cx="76" cy="150" r="9" data-organ="lungs"/>
-              <circle cx="114" cy="160" r="9" data-organ="heart"/>
-              <circle cx="100" cy="215" r="9" data-organ="fertility"/>
-              <circle cx="168" cy="226" r="9" data-organ="skin"/>
+              <circle cx="110" cy="32" r="8" data-organ="brain" role="button" tabindex="0" aria-label="الدماغ"/>
+              <circle cx="110" cy="58" r="8" data-organ="mouth" role="button" tabindex="0" aria-label="الفم"/>
+              <circle cx="86" cy="146" r="8" data-organ="lungs" role="button" tabindex="0" aria-label="الرئتان"/>
+              <circle cx="132" cy="152" r="8" data-organ="heart" role="button" tabindex="0" aria-label="القلب"/>
             </g>
           </svg>
         </div>
 
-        <div class="organs" role="tablist" aria-label="أعضاء الجسم">
-          <button class="organ active" role="tab" aria-selected="true" data-organ="lungs">
-            <span class="organ-name">الرئتان</span>
-            <span class="organ-text">التدخين من أكبر أسباب سرطان الرئة والانسداد الرئوي المزمن. يدمّر الأهداب التي تنظف الرئة، فيبدأ السعال وضيق التنفس.</span>
-          </button>
-          <button class="organ" role="tab" aria-selected="false" data-organ="heart">
-            <span class="organ-name">القلب والأوعية</span>
-            <span class="organ-text">يرفع ضغط الدم ونبض القلب، ويُضيّق الشرايين ويزيد تجلّط الدم، فترتفع احتمالات الأزمات القلبية والسكتات الدماغية.</span>
-          </button>
-          <button class="organ" role="tab" aria-selected="false" data-organ="brain">
-            <span class="organ-name">الدماغ والإدمان</span>
-            <span class="organ-text">النيكوتين مادة شديدة الإدمان، وأخطر ما تكون على المراهقين والشباب لأنها تؤثر على نمو الدماغ والانتباه ومهارات التعلم.</span>
-          </button>
-          <button class="organ" role="tab" aria-selected="false" data-organ="mouth">
-            <span class="organ-name">الفم والحلق</span>
-            <span class="organ-text">يرتبط بسرطانات الفم والحلق والمريء، ويسبب اصفرار الأسنان وأمراض اللثة ورائحة الفم الكريهة وضعف حاستي الشم والتذوق.</span>
-          </button>
-          <button class="organ" role="tab" aria-selected="false" data-organ="fertility">
-            <span class="organ-name">الخصوبة والحمل</span>
-            <span class="organ-text">يقلل الخصوبة عند الرجال والنساء، ويزيد احتمالات الإجهاض والولادة المبكرة وانخفاض وزن المولود.</span>
-          </button>
-          <button class="organ" role="tab" aria-selected="false" data-organ="skin">
-            <span class="organ-name">المناعة والجلد</span>
-            <span class="organ-text">يُضعف جهاز المناعة فيجعلك أكثر عرضة للعدوى، ويقلل تدفق الدم إلى الجلد فيظهر الشحوب والتجاعيد المبكرة ويتأخر التئام الجروح.</span>
-          </button>
+        <div class="organ-main">
+          <h3 class="organ-title" id="organTitle">الرئتان</h3>
+          <p class="organ-detail" id="organDetail">التدخين من أكبر أسباب سرطان الرئة والانسداد الرئوي المزمن. يدمّر الأهداب التي تنظف الرئة، فيبدأ السعال وضيق التنفس.</p>
+          <ul class="organ-list" role="tablist" aria-label="أعضاء الجسم">
+            <li><button role="tab" aria-selected="true" class="organ" data-organ="lungs" data-title="الرئتان" data-text="التدخين من أكبر أسباب سرطان الرئة والانسداد الرئوي المزمن. يدمّر الأهداب التي تنظف الرئة، فيبدأ السعال وضيق التنفس.">الرئتان</button></li>
+            <li><button role="tab" aria-selected="false" class="organ" data-organ="heart" data-title="القلب والأوعية" data-text="يرفع ضغط الدم ونبض القلب، ويُضيّق الشرايين ويزيد تجلّط الدم، فترتفع احتمالات الأزمات القلبية والسكتات الدماغية.">القلب والأوعية</button></li>
+            <li><button role="tab" aria-selected="false" class="organ" data-organ="brain" data-title="الدماغ والإدمان" data-text="النيكوتين مادة شديدة الإدمان، وأخطر ما تكون على المراهقين والشباب لأنها تؤثر على نمو الدماغ والانتباه ومهارات التعلم.">الدماغ والإدمان</button></li>
+            <li><button role="tab" aria-selected="false" class="organ" data-organ="mouth" data-title="الفم والحلق" data-text="يرتبط بسرطانات الفم والحلق والمريء، ويسبب اصفرار الأسنان وأمراض اللثة ورائحة الفم الكريهة وضعف حاستي الشم والتذوق.">الفم والحلق</button></li>
+            <li><button role="tab" aria-selected="false" class="organ" data-organ="fertility" data-title="الخصوبة والحمل" data-text="يقلل الخصوبة عند الرجال والنساء، ويزيد احتمالات الإجهاض والولادة المبكرة وانخفاض وزن المولود.">الخصوبة والحمل</button></li>
+            <li><button role="tab" aria-selected="false" class="organ" data-organ="skin" data-title="المناعة والجلد" data-text="يُضعف جهاز المناعة فيجعلك أكثر عرضة للعدوى، ويقلل تدفق الدم إلى الجلد فيظهر الشحوب والتجاعيد المبكرة ويتأخر التئام الجروح.">المناعة والجلد</button></li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Others -->
-  <section id="others" class="section others">
-    <div class="wrap others-grid">
-      <div>
-        <h2 class="section-title light">دخانك لا يبقى في رئتيك وحدك</h2>
-        <p class="others-lead">لا يوجد مستوى آمن للتعرض للتدخين السلبي. فهو يسبب أمراض القلب وسرطان الرئة لمن لم يلمس سيجارة قط، ويكون أشد خطرًا على الأطفال والحوامل.</p>
-        <p class="source-note light">المصدر: <a href="https://www.who.int/ar/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">منظمة الصحة العالمية</a></p>
+  <section id="others" class="section dark">
+    <div class="wrap">
+      <p class="kicker">03 — من حولك</p>
+      <h2 class="h2 light">دخانك لا يبقى في رئتيك وحدك</h2>
+      <div class="others-grid">
+        <div>
+          <p class="lead light">لا يوجد مستوى آمن للتعرض للتدخين السلبي. فهو يسبب أمراض القلب وسرطان الرئة لمن لم يلمس سيجارة قط، ويكون أشد خطرًا على الأطفال والحوامل.</p>
+          <p class="source light">المصدر: <a href="https://www.who.int/ar/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">منظمة الصحة العالمية</a></p>
+        </div>
+        <ul class="rows">
+          <li><strong>الأطفال</strong><span>يصابون أكثر بالربو والتهابات الصدر والأذن.</span></li>
+          <li><strong>الحوامل</strong><span>يتعرّض أجنّتهن لخطر انخفاض الوزن والولادة المبكرة.</span></li>
+          <li><strong>الأسرة كلها</strong><span>تستنشق السموم العالقة في الملابس والأثاث والسيارة.</span></li>
+          <li><strong>الشيشة والسجائر الإلكترونية</strong><span>ليست بدائل آمنة، فالتبغ والنيكوتين ضاران بكل أشكالهما.</span></li>
+        </ul>
       </div>
-      <ul class="others-list">
-        <li><strong>الأطفال</strong> يصابون أكثر بالربو والتهابات الصدر والأذن.</li>
-        <li><strong>الحوامل</strong> يتعرّض أجنّتهن لخطر انخفاض الوزن والولادة المبكرة.</li>
-        <li><strong>الأسرة كلها</strong> تستنشق السموم العالقة في الملابس والأثاث والسيارة.</li>
-        <li><strong>الشيشة والسجائر الإلكترونية</strong> ليست بدائل آمنة، فالتبغ والنيكوتين ضاران بكل أشكالهما.</li>
-      </ul>
     </div>
   </section>
 
-  <!-- Quit timeline -->
-  <section id="quit" class="section quit">
+  <section id="quit" class="section">
     <div class="wrap">
-      <h2 class="section-title">جسمك يبدأ التعافي فورًا</h2>
-      <p class="section-intro">هذا ما يحدث بعد آخر سيجارة، وفق <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation" target="_blank" rel="noopener">منظمة الصحة العالمية</a>.</p>
+      <p class="kicker">04 — بعد آخر سيجارة</p>
+      <h2 class="h2">جسمك يبدأ التعافي فورًا</h2>
+      <p class="intro">هذا ما يحدث بعد آخر سيجارة، وفق <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation" target="_blank" rel="noopener">منظمة الصحة العالمية</a>.</p>
       <ol class="timeline">
         <li><span class="t-when">20 دقيقة</span><span class="t-what">ينخفض معدل ضربات القلب وضغط الدم.</span></li>
         <li><span class="t-when">12 ساعة</span><span class="t-what">يعود مستوى أول أكسيد الكربون في الدم إلى الطبيعي.</span></li>
@@ -163,16 +162,16 @@
         <li><span class="t-when">10 سنوات</span><span class="t-what">ينخفض خطر سرطان الرئة إلى نحو النصف، ويقل خطر سرطانات الفم والحلق والمريء والمثانة والبنكرياس.</span></li>
         <li><span class="t-when">15 سنة</span><span class="t-what">يصبح خطر أمراض القلب التاجية مثل غير المدخن.</span></li>
       </ol>
-      <p class="never-late"><strong>لم يفت الأوان أبدًا.</strong> من يُقلع في سن الثلاثين يكسب قرابة 10 سنوات من متوسط العمر المتوقع، وحتى في سن الستين يكسب نحو 3 سنوات.</p>
+      <p class="note"><strong>لم يفت الأوان أبدًا.</strong> من يُقلع في سن الثلاثين يكسب قرابة 10 سنوات من متوسط العمر المتوقع، وحتى في سن الستين يكسب نحو 3 سنوات.</p>
     </div>
   </section>
 
-  <!-- Cost calculator -->
-  <section id="cost" class="section cost">
-    <div class="wrap cost-grid">
-      <div>
-        <h2 class="section-title">كم يحرق التدخين من جيبك؟</h2>
-        <p class="section-intro">أدخل عاداتك لترى ما تنفقه، وما يمكن أن توفّره إذا أقلعت.</p>
+  <section id="cost" class="section alt">
+    <div class="wrap">
+      <p class="kicker">05 — التكلفة</p>
+      <h2 class="h2">كم يحرق التدخين من جيبك؟</h2>
+      <p class="intro">أدخل عاداتك لترى ما تنفقه، وما يمكن أن توفّره إذا أقلعت.</p>
+      <div class="cost-grid">
         <form class="calc" id="calc" onsubmit="return false">
           <label>عدد السجائر يوميًا
             <input type="number" id="perDay" min="1" max="80" value="20" inputmode="numeric">
@@ -183,37 +182,62 @@
           <label>عدد سنوات التدخين
             <input type="number" id="years" min="0" max="80" value="10" inputmode="numeric">
           </label>
+          <p class="calc-note">نفترض أن العلبة تحتوي على 20 سيجارة. غيّر السعر حسب النوع الذي تشتريه.</p>
         </form>
-        <p class="calc-note">نفترض أن العلبة تحتوي على 20 سيجارة. غيّر السعر حسب النوع الذي تشتريه.</p>
-      </div>
-      <div class="calc-out" aria-live="polite">
-        <div class="out-row"><span>في الشهر</span><strong id="oMonth">—</strong></div>
-        <div class="out-row"><span>في السنة</span><strong id="oYear">—</strong></div>
-        <div class="out-row big"><span>ما أنفقته حتى الآن</span><strong id="oTotal">—</strong></div>
-        <div class="out-row"><span>عدد السجائر حتى الآن</span><strong id="oCigs">—</strong></div>
+        <div class="calc-out" aria-live="polite">
+          <div class="out-row"><span>في الشهر</span><strong id="oMonth">—</strong></div>
+          <div class="out-row"><span>في السنة</span><strong id="oYear">—</strong></div>
+          <div class="out-row big"><span>ما أنفقته حتى الآن</span><strong id="oTotal">—</strong></div>
+          <div class="out-row"><span>عدد السجائر حتى الآن</span><strong id="oCigs">—</strong></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Help -->
   <section id="help" class="section help">
     <div class="wrap">
-      <h2 class="section-title">خطوات عملية للإقلاع</h2>
-      <div class="tips">
-        <article class="tip"><span class="tip-n">1</span><h3>حدّد يومًا</h3><p>اختر تاريخًا قريبًا للإقلاع خلال الأسبوعين القادمين، وأخبر من حولك به.</p></article>
-        <article class="tip"><span class="tip-n">2</span><h3>اعرف محفّزاتك</h3><p>القهوة، والتوتر، وبعد الأكل، وصحبة المدخنين. جهّز بديلًا لكل موقف.</p></article>
-        <article class="tip"><span class="tip-n">3</span><h3>تخلّص من كل شيء</h3><p>السجائر والولاعات والطفايات، من البيت والسيارة ومكان العمل.</p></article>
-        <article class="tip"><span class="tip-n">4</span><h3>اصبر على الرغبة</h3><p>الرغبة الملحّة تزول خلال دقائق. اشرب ماءً، أو تمشَّ، أو تنفّس ببطء.</p></article>
-        <article class="tip"><span class="tip-n">5</span><h3>اطلب مساعدة متخصصة</h3><p>المشورة والأدوية يمكن أن تضاعف فرصتك في الإقلاع بنجاح.</p></article>
-        <article class="tip"><span class="tip-n">6</span><h3>لا تيأس من الانتكاس</h3><p>أغلب الناجحين حاولوا أكثر من مرة. كل محاولة تقرّبك من النجاح.</p></article>
+      <p class="kicker">06 — المساعدة</p>
+      <h2 class="h2">خطوات عملية للإقلاع</h2>
+      <p class="intro">الإقلاع ليس مسألة عزيمة وحدها. جهّز الخطة، واستعن بمن حولك، ولا تتردد في طلب مساعدة متخصصة.</p>
+
+      <ol class="steps">
+        <li><span class="step-n">1</span><div><h3>حدّد يومًا</h3><p>اختر تاريخًا قريبًا للإقلاع خلال الأسبوعين القادمين، وأخبر من حولك به.</p></div></li>
+        <li><span class="step-n">2</span><div><h3>اعرف محفّزاتك</h3><p>القهوة، والتوتر، وبعد الأكل، وصحبة المدخنين. جهّز بديلًا لكل موقف.</p></div></li>
+        <li><span class="step-n">3</span><div><h3>تخلّص من كل شيء</h3><p>السجائر والولاعات والطفايات، من البيت والسيارة ومكان العمل.</p></div></li>
+        <li><span class="step-n">4</span><div><h3>اصبر على الرغبة</h3><p>الرغبة الملحّة تزول خلال دقائق. اشرب ماءً، أو تمشَّ، أو تنفّس ببطء.</p></div></li>
+        <li><span class="step-n">5</span><div><h3>اطلب مساعدة متخصصة</h3><p>المشورة والأدوية يمكن أن تضاعف فرصتك في الإقلاع بنجاح.</p></div></li>
+        <li><span class="step-n">6</span><div><h3>لا تيأس من الانتكاس</h3><p>أغلب الناجحين حاولوا أكثر من مرة. كل محاولة تقرّبك من النجاح.</p></div></li>
+      </ol>
+
+      <div class="hotline" id="hotline">
+        <div class="hotline-main">
+          <p class="hotline-label">في مصر، اطلب المساعدة على الخط الساخن لوزارة الصحة</p>
+          <div class="numbers">
+            <a class="num" href="tel:105">105</a>
+            <a class="num alt-num" href="tel:15335">15335</a>
+          </div>
+          <p class="hotline-sub">تقدم الدولة خدمات مساعدة على الإقلاع عبر الخطين الساخنين 105 و15335، ونحو 28 عيادة في المستشفيات على مستوى الجمهورية، بحسب <a href="https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D9%84%D8%AD%D8%AF-%D9%85%D9%86-%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86/" target="_blank" rel="noopener">الهيئة العامة للاستعلامات</a>.</p>
+        </div>
+        <div class="hotline-side">
+          <h3>ماذا أقول عندما أتصل؟</h3>
+          <p>«أريد المساعدة في الإقلاع عن التدخين». من حقك أن تسأل عن أقرب عيادة، وعن الأدوية أو البدائل التي تناسب حالتك.</p>
+          <p class="small">وللاستشارة النفسية: <a href="tel:16328">16328</a></p>
+        </div>
       </div>
 
-      <div class="hotline">
-        <div>
-          <p class="hotline-label">في مصر، اتصل بالخط الساخن لوزارة الصحة للمساعدة على الإقلاع</p>
-          <p class="hotline-num"><a href="tel:105">105</a></p>
-        </div>
-        <p class="hotline-sub">تقدم الدولة خدمات مساعدة على الإقلاع عبر الخطين الساخنين 105 و15335، ونحو 28 عيادة في المستشفيات على مستوى الجمهورية، بحسب <a href="https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%AC%D9%87%D9%88%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D9%84%D8%AD%D8%AF-%D9%85%D9%86-%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86/" target="_blank" rel="noopener">الهيئة العامة للاستعلامات</a>.</p>
+      <div class="faq">
+        <details>
+          <summary>هل السجائر الإلكترونية والشيشة بدائل آمنة؟</summary>
+          <p>لا. التبغ والنيكوتين ضاران بكل أشكالهما، ولا يوجد مستوى آمن للتعرض لهما.</p>
+        </details>
+        <details>
+          <summary>هل فات الأوان بعد سنوات من التدخين؟</summary>
+          <p>لم يفت الأوان. الجسم يبدأ التعافي بعد 20 دقيقة من آخر سيجارة، ويستمر في التحسن لسنوات.</p>
+        </details>
+        <details>
+          <summary>ماذا لو رجعت للتدخين؟</summary>
+          <p>أغلب من نجحوا في الإقلاع حاولوا أكثر من مرة. عُد إلى خطتك من جديد، واطلب المساعدة بدل أن تلوم نفسك.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -222,7 +246,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <p class="foot-quote">أجمل نَفَس هو الذي لا يحمل دخانًا.</p>
+    <p class="quote">أجمل نَفَس هو الذي لا يحمل دخانًا.</p>
     <p class="foot-src">المصادر:
       <a href="https://www.who.int/ar/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener">منظمة الصحة العالمية: التبغ والنيكوتين</a> ·
       <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation" target="_blank" rel="noopener">منظمة الصحة العالمية: فوائد الإقلاع</a> ·
